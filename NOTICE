@@ -1,0 +1,12 @@
+Third-party data bundled with aiobd2
+====================================
+
+src/aiobd2/data/dtc_codes.db
+  Source:  https://github.com/Wal33D/dtc-database
+  Commit:  04c43d72e7db7197658b6f72fe582c5076d9eee8
+  License: MIT — Copyright (c) 2024 Wal33D (Waleed Judah)
+  sha256:  099a4ffd60398112...  (first 16 hex digits; full file vendored unmodified)
+
+The database aggregates community-sourced DTC definitions. Definitions are
+NOT manufacturer-verified; generic (SAE) and per-manufacturer entries are
+labeled distinctly by the lookup tool.
