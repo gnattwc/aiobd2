@@ -32,6 +32,9 @@ Then ask Claude Code to "check the car". Use `AIOBD2_PORT=mock:mazda3` instead
 to replay bytes recorded from a real Mazda 3, idling and then driving.
 
 For a real car, see [docs/setup.md](docs/setup.md).
+To run it on an Android tablet in the car, use
+[aiobd2-android-bridge](https://github.com/gnattwc/aiobd2-android-bridge), which
+connects Termux to the Bluetooth adapter.
 
 ## Tools
 
